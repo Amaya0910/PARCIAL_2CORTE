@@ -6,7 +6,7 @@ public class ValidarSMS implements ValidarMensaje{
 
     @Override
     public void Validar(Mensaje mensaje) {
-        if (mensaje.getDestinatario() == null || mensaje.getDestinatario().length() >= 10) {
+        if (mensaje.getDestinatario() == null || mensaje.getDestinatario().length() > 10) {
             throw new IllegalArgumentException("El número de teléfono del SMS no es válido");
         }
 
